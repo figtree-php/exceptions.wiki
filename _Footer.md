@@ -1,0 +1,1 @@
+[FigTree Exceptions](https://github.com/figtree-php/exceptions/wiki/)
