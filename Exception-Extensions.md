@@ -1,4 +1,4 @@
-This package not only adds a new set of Exceptions, but also adds a couple new abilities to them.
+This package not only adds a [new set of Exceptions](https://github.com/figtree-php/exceptions/wiki/Available-Exceptions), but also adds a couple new abilities to them.
 
 ## Severity
 
