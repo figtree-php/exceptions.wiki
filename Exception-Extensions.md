@@ -12,4 +12,4 @@ This interface also provides a way of associating an Exception with a PHP severi
 
 The interface `FigTree\Exceptions\Contracts\LocatableExceptionInterface` is used by all Exceptions in this package to provide the method `onFileLine(string $file, int $line)` to set the file and line properties manually.
 
-This is useful for cases such as needing the values retrieved from the `headers_sent()` function).
+This is useful for cases such as debugging errors detected by [`headers_sent()`](https://www.php.net/manual/en/function.headers-sent).
