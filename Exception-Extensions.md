@@ -10,4 +10,4 @@ This interface also provides a way of associating an Exception with a PHP severi
 
 ## Exception Location
 
-If you need to manually set the file and location of an Exception (such as needing the values retrieved from the `headers_sent()` function), the trait `FigTree\Exceptions\Concerns` provides the method `onFileLine(string $file, int $line)`. All Exceptions in this package use this trait.
+If you need to manually set the file and location of an Exception (such as needing the values retrieved from the `headers_sent()` function), all Exceptions in this package provide the method `onFileLine(string $file, int $line)` to set the file and line manually.
