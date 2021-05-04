@@ -2,12 +2,17 @@ Exceptions are available within the `FigTree\Exceptions` namespace.
 
 ## Extended Native Exceptions
 
+* [`BadFunctionCallException`](https://www.php.net/manual/en/class.badfunctioncallexception.php)
+* [`BadMethodCallException`](https://www.php.net/manual/en/class.badmethodcallexception.php)
 * [`DomainException`](https://www.php.net/manual/en/class.domainexception.php)
 * [`Exception`](https://www.php.net/manual/en/class.exception.php)
 * [`InvalidArgumentException`](https://www.php.net/manual/en/class.invalidargumentexception.php)
+* [`LengthException`](https://www.php.net/manual/en/class.lengthexception.php)
 * [`LogicException`](https://www.php.net/manual/en/class.logicexception.php)
 * [`OutOfBoundsException`](https://www.php.net/manual/en/class.outofboundsexception.php)
 * [`OutOfRangeException`](https://www.php.net/manual/en/class.exception.php)
+* [`OverflowException`](https://www.php.net/manual/en/class.overflowexception.php)
+* [`RangeException`](https://www.php.net/manual/en/class.rangeexception.php)
 * [`RuntimeException`](https://www.php.net/manual/en/class.exception.php)
 * [`UnexpectedValueException`](https://www.php.net/manual/en/class.exception.php)
 
